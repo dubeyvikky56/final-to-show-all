@@ -34,7 +34,7 @@ public class OtpService {
         try {
             SimpleMailMessage message = new SimpleMailMessage();
             message.setTo(email);
-            message.setSubject("Ye le laude tera OTP");
+            message.setSubject("Bhai otp likh");
             message.setText("OTP likh bsdk: " + otp + "\n\nThis code expires in 5 minutes. Do not share it.");
             mailSender.send(message);
             log.info("✅ OTP sent to {} via email", email);
